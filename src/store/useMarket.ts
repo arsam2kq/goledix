@@ -1,6 +1,7 @@
 "use client";
 
 import { create } from "zustand";
+import { fetchMarket } from "@/lib/data-source";
 import type { MarketSnapshot, Quote } from "@/lib/types";
 
 type MarketState = {
@@ -19,9 +20,8 @@ export const useMarket = create<MarketState>((set, get) => ({
   refresh: async () => {
     if (get().loading && get().snapshot) return;
     try {
-      const res = await fetch("/api/market", { cache: "no-store" });
-      const data = (await res.json()) as MarketSnapshot | { ok: false; error: string };
-      if (!res.ok || !data.ok) {
+      const data = (await fetchMarket()) as MarketSnapshot | { ok: false; error: string };
+      if (!data.ok) {
         const message = "error" in data ? data.error : "دریافت داده ناموفق بود";
         set({ error: message, loading: false });
         return;

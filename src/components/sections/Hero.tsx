@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ArrowLeft, ArrowUpLeft, Sparkles } from "lucide-react";
 import { useMarket } from "@/store/useMarket";
+import { fetchHistory } from "@/lib/data-source";
 import type { HistoryPayload } from "@/lib/types";
 import {
   formatClock,
@@ -24,8 +25,7 @@ function useGoldTrend() {
 
   useEffect(() => {
     let active = true;
-    fetch("/api/history?series=geram18&range=1m")
-      .then((res) => res.json())
+    fetchHistory("geram18", "1m")
       .then((payload: HistoryPayload) => {
         if (!active || !payload.ok) return;
         const series = payload.series.find((item) => item.id === "geram18") ?? payload.series[0];

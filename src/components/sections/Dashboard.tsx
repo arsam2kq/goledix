@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { ArrowDownRight, ArrowUpRight, Minus } from "lucide-react";
 import { useMarket } from "@/store/useMarket";
+import { fetchHistory } from "@/lib/data-source";
 import { formatClock, formatPercent, formatToman, formatUsd, formatValue } from "@/lib/format";
 import type { HistoryPayload, Quote } from "@/lib/types";
 import { CountUp } from "@/components/ui/CountUp";
@@ -37,8 +38,7 @@ function useSparklines() {
 
   useEffect(() => {
     let active = true;
-    fetch("/api/history?series=geram18,geram24,dollar,ons&range=1m")
-      .then((res) => res.json())
+    fetchHistory("geram18,geram24,dollar,ons", "1m")
       .then((payload: HistoryPayload) => {
         if (!active || !payload.ok) return;
         const map: Record<string, number[]> = {};

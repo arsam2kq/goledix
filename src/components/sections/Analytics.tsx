@@ -15,6 +15,7 @@ import {
 import { Activity, RefreshCw } from "lucide-react";
 import { motion } from "framer-motion";
 import { formatPercent, formatValue, toPersianDigits } from "@/lib/format";
+import { fetchHistory } from "@/lib/data-source";
 import type { Candle, HistoryPayload, HistorySeries } from "@/lib/types";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -216,9 +217,8 @@ export function Analytics() {
     setLoading(true);
     setError(null);
     try {
-      const res = await fetch(`/api/history?series=${seriesId}&range=${range}`);
-      const data = (await res.json()) as HistoryPayload | { ok: false; error: string };
-      if (!res.ok || !data.ok) {
+      const data = (await fetchHistory(seriesId, range)) as HistoryPayload | { ok: false; error: string };
+      if (!data.ok) {
         setError("error" in data ? data.error : "دریافت تاریخچه ناموفق بود");
         setPayload(null);
         return;
@@ -242,8 +242,7 @@ export function Analytics() {
       return;
     }
     let active = true;
-    fetch(`/api/history?series=${compareId}&range=${range}`)
-      .then((res) => res.json())
+    fetchHistory(compareId, range)
       .then((data: HistoryPayload | { ok: false }) => {
         if (active && data.ok) setComparePayload(data as HistoryPayload);
       })

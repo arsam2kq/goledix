@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ArrowUpLeft, Bitcoin, Coins, DollarSign, Globe, LineChart, Newspaper, RefreshCw } from "lucide-react";
 import { formatRelative, toPersianDigits } from "@/lib/format";
+import { fetchNews } from "@/lib/data-source";
 import type { NewsCategory, NewsItem, NewsPayload } from "@/lib/types";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -235,9 +236,8 @@ export function News() {
     setLoading(true);
     setError(null);
     try {
-      const res = await fetch("/api/news");
-      const data = (await res.json()) as NewsPayload | { ok: false; error: string };
-      if (!res.ok || !data.ok) {
+      const data = (await fetchNews()) as NewsPayload | { ok: false; error: string };
+      if (!data.ok) {
         setError("error" in data ? data.error : "دریافت اخبار ناموفق بود");
         setPayload(null);
         return;

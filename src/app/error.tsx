@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { RefreshCw, TriangleAlert } from "lucide-react";
+import { publicPath } from "@/lib/data-source";
 
 export default function ErrorBoundary({
   error,
@@ -35,7 +36,7 @@ export default function ErrorBoundary({
             <RefreshCw className="h-4 w-4" />
             تلاش دوباره
           </button>
-          <a href="/" className="btn-ghost">
+          <a href={publicPath("/") || "/"} className="btn-ghost">
             بازگشت به خانه
           </a>
         </div>

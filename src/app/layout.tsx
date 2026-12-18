@@ -2,9 +2,11 @@ import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/vazirmatn";
 import "./globals.css";
 
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
-  alternates: { canonical: "/" },
+  metadataBase: new URL(BASE_URL),
+  alternates: { canonical: `${BASE_URL}/` },
   title: "گلدیکس | پلتفرم هوشمند بازار طلا و فلزات گران‌بها",
   description:
     "قیمت لحظه‌ای طلا، سکه و ارز با داده‌های واقعی بازار؛ تحلیل تکنیکال، ماشین‌حساب حرفه‌ای طلا و اخبار اقتصادی در یک تجربهٔ سه‌بعدی.",
@@ -26,7 +28,7 @@ export const metadata: Metadata = {
     siteName: "GOLEDIX",
     images: [
       {
-        url: "/og.png",
+        url: `${BASE_URL}/og.png`,
         width: 1200,
         height: 630,
         alt: "گلدیکس — پلتفرم سه‌بعدی بازار طلا و فلزات گران‌بها",
@@ -37,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "گلدیکس | پلتفرم هوشمند بازار طلا",
     description: "بازار طلا، ارز و فلزات گران‌بها در یک محیط سه‌بعدی سینمایی با دادهٔ زندهٔ بازار.",
-    images: ["/og.png"],
+    images: [`${BASE_URL}/og.png`],
   },
   robots: { index: true, follow: true },
 };
@@ -48,8 +50,6 @@ export const viewport: Viewport = {
   themeColor: "#050608",
   colorScheme: "dark",
 };
-
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
 const structuredData = {
   "@context": "https://schema.org",
