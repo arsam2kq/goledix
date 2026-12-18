@@ -1,0 +1,192 @@
+{
+  "generatedAt": "2026-12-18T16:53:22.235Z",
+  "total": 37,
+  "failed": 0,
+  "report": [
+    {
+      "ok": true,
+      "label": "market",
+      "fetchedAt": "2026-12-18T16:53:24.219Z"
+    },
+    {
+      "ok": true,
+      "label": "history geram18 1m",
+      "fetchedAt": "2026-12-18T16:53:25.315Z"
+    },
+    {
+      "ok": true,
+      "label": "history geram18 3m",
+      "fetchedAt": "2026-12-18T16:53:25.426Z"
+    },
+    {
+      "ok": true,
+      "label": "history geram18 6m",
+      "fetchedAt": "2026-12-18T16:53:25.426Z"
+    },
+    {
+      "ok": true,
+      "label": "history geram18 1y",
+      "fetchedAt": "2026-12-18T16:53:25.488Z"
+    },
+    {
+      "ok": true,
+      "label": "history geram24 1m",
+      "fetchedAt": "2026-12-18T16:53:25.569Z"
+    },
+    {
+      "ok": true,
+      "label": "history geram24 3m",
+      "fetchedAt": "2026-12-18T16:53:25.570Z"
+    },
+    {
+      "ok": true,
+      "label": "history geram18 5y",
+      "fetchedAt": "2026-12-18T16:53:25.582Z"
+    },
+    {
+      "ok": true,
+      "label": "history geram24 6m",
+      "fetchedAt": "2026-12-18T16:53:25.595Z"
+    },
+    {
+      "ok": true,
+      "label": "history geram24 1y",
+      "fetchedAt": "2026-12-18T16:53:25.665Z"
+    },
+    {
+      "ok": true,
+      "label": "history mesghal 1m",
+      "fetchedAt": "2026-12-18T16:53:25.746Z"
+    },
+    {
+      "ok": true,
+      "label": "history geram24 5y",
+      "fetchedAt": "2026-12-18T16:53:25.762Z"
+    },
+    {
+      "ok": true,
+      "label": "history mesghal 3m",
+      "fetchedAt": "2026-12-18T16:53:25.766Z"
+    },
+    {
+      "ok": true,
+      "label": "history mesghal 6m",
+      "fetchedAt": "2026-12-18T16:53:25.852Z"
+    },
+    {
+      "ok": true,
+      "label": "history mesghal 1y",
+      "fetchedAt": "2026-12-18T16:53:25.978Z"
+    },
+    {
+      "ok": true,
+      "label": "history mesghal 5y",
+      "fetchedAt": "2026-12-18T16:53:26.081Z"
+    },
+    {
+      "ok": true,
+      "label": "history dollar 1m",
+      "fetchedAt": "2026-12-18T16:53:26.084Z"
+    },
+    {
+      "ok": true,
+      "label": "history dollar 3m",
+      "fetchedAt": "2026-12-18T16:53:26.175Z"
+    },
+    {
+      "ok": true,
+      "label": "history dollar 6m",
+      "fetchedAt": "2026-12-18T16:53:26.276Z"
+    },
+    {
+      "ok": true,
+      "label": "history dollar 1y",
+      "fetchedAt": "2026-12-18T16:53:26.423Z"
+    },
+    {
+      "ok": true,
+      "label": "history dollar 5y",
+      "fetchedAt": "2026-12-18T16:53:26.470Z"
+    },
+    {
+      "ok": true,
+      "label": "history ons 1m",
+      "fetchedAt": "2026-12-18T16:53:26.536Z"
+    },
+    {
+      "ok": true,
+      "label": "history ons 3m",
+      "fetchedAt": "2026-12-18T16:53:26.664Z"
+    },
+    {
+      "ok": true,
+      "label": "history ons 6m",
+      "fetchedAt": "2026-12-18T16:53:26.875Z"
+    },
+    {
+      "ok": true,
+      "label": "history ons 1y",
+      "fetchedAt": "2026-12-18T16:53:27.016Z"
+    },
+    {
+      "ok": true,
+      "label": "history silver 1m",
+      "fetchedAt": "2026-12-18T16:53:27.317Z"
+    },
+    {
+      "ok": true,
+      "label": "history ons 5y",
+      "fetchedAt": "2026-12-18T16:53:27.320Z"
+    },
+    {
+      "ok": true,
+      "label": "history silver 3m",
+      "fetchedAt": "2026-12-18T16:53:27.336Z"
+    },
+    {
+      "ok": true,
+      "label": "history silver 6m",
+      "fetchedAt": "2026-12-18T16:53:27.402Z"
+    },
+    {
+      "ok": true,
+      "label": "history silver 1y",
+      "fetchedAt": "2026-12-18T16:53:27.575Z"
+    },
+    {
+      "ok": true,
+      "label": "history silver 5y",
+      "fetchedAt": "2026-12-18T16:53:27.646Z"
+    },
+    {
+      "ok": true,
+      "label": "history comex 1m",
+      "fetchedAt": "2026-12-18T16:53:28.479Z"
+    },
+    {
+      "ok": true,
+      "label": "history comex 1y",
+      "fetchedAt": "2026-12-18T16:53:28.752Z"
+    },
+    {
+      "ok": true,
+      "label": "history comex 3m",
+      "fetchedAt": "2026-12-18T16:53:28.773Z"
+    },
+    {
+      "ok": true,
+      "label": "history comex 6m",
+      "fetchedAt": "2026-12-18T16:53:28.793Z"
+    },
+    {
+      "ok": true,
+      "label": "history comex 5y",
+      "fetchedAt": "2026-12-18T16:53:29.021Z"
+    },
+    {
+      "ok": true,
+      "label": "news",
+      "fetchedAt": "2026-12-18T16:53:30.179Z"
+    }
+  ]
+}

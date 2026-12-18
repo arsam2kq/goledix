@@ -1,0 +1,4 @@
+:HL["/goledix/_next/static/chunks/39i4zng64fq4t.css","style"]
+:HC["/",""]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"TJLVzckXrlbtc8jI3DgpL","t":{"t":{"s":"","h":84,"c":"$Q1"}}}

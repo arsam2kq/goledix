@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://arsam2kq.github.io/goledix
+Sitemap: https://arsam2kq.github.io/goledix/sitemap.xml
